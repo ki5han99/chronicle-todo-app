@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html, body {
+    height: 100%;
+    background-color: #0f0f11;
+    color: #f0ede8;
+  }
+
+  #root {
+    height: 100%;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a2e;
+    border-radius: 2px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a3a3e;
+  }
+
+  input, textarea, select {
+    outline: none;
+    background: transparent;
+    color: inherit;
+    font-family: inherit;
+  }
+
+  ::selection {
+    background: rgba(245, 158, 11, 0.25);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent hover:bg-accent-dim text-void font-display font-semibold text-sm px-4 py-2 rounded-md transition-colors duration-150;
+  }
+  .btn-ghost {
+    @apply text-ink-mid hover:text-ink hover:bg-lift font-display text-sm px-3 py-1.5 rounded-md transition-colors duration-150;
+  }
+  .input-base {
+    @apply w-full bg-surface border border-rim rounded-md px-3 py-2 text-sm font-mono text-ink placeholder-ink-faint focus:border-accent/60 focus:ring-1 focus:ring-accent/20 transition-colors duration-150;
+  }
+  .card-base {
+    @apply bg-card border border-rim rounded-lg;
+  }
+  .tag {
+    @apply text-xs font-mono px-2 py-0.5 rounded-full border;
+  }
+}

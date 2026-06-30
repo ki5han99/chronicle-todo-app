@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/sainandakishanedimadakala/Documents/**)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5174)",
+      "WebSearch",
+      "WebFetch(domain:claude.com)",
+      "Skill(claude-api)",
+      "Skill(run)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(node -e ' *)",
+      "Bash(node *)",
+      "Bash(pkill -f \"node.*index.js\")",
+      "Bash(curl -s -X POST http://localhost:3001/api/tasks/rollover -H \"Content-Type: application/json\" -d '{\"skip_weekends\":false}')",
+      "Bash(curl -s http://localhost:3001/api/tasks/rollover -X POST -H \"Content-Type: application/json\" -d '{\"skip_weekends\":false}')",
+      "Bash(python3 -m json.tool)"
+    ]
+  }
+}

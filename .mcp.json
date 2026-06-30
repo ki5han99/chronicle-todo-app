@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chronicle": {
+      "command": "node",
+      "args": ["/Users/sainandakishanedimadakala/Documents/todo-app/server/mcp.js"]
+    }
+  }
+}
